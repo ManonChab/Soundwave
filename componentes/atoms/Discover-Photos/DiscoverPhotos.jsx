@@ -1,4 +1,4 @@
-import covers from "../../src/assets/covers.jpg"
+import covers from "../../../src/assets/covers.jpg"
 import "./DiscoverPhotos.css"
 
 export const DiscoverPhotos = () => {

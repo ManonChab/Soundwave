@@ -1,7 +1,7 @@
-import "../styles/Home.css"
-import Title from "../../componentes/Title/Title.jsx"
-import Woman from "../../componentes/Woman/Woman.jsx";
-import Circles from "../../componentes/Circles/Circles.jsx";
+import "../pages/styles/Home.css"
+import Title from "../organisms/Title/Title.jsx"
+import Woman from "../atoms/Woman/Woman.jsx";
+import Circles from "../molecules/Circles/Circles.jsx";
 
 const Home = () => {
     return (

@@ -1,4 +1,4 @@
-import logo from "../../src/assets/logo.png"
+import logo from "../../../src/assets/logo.png"
 import "./logo.css"
 
 const Logo = () => {

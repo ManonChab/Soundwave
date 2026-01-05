@@ -1,5 +1,5 @@
-import { DiscoverButtons } from "../Discover-Buttons/DiscoverButtons.jsx"
-import "../Discover-Title/DiscoverTitle.css"
+import { DiscoverButtons } from "../../molecules/Discover-Buttons/DiscoverButtons.jsx"
+import "./DiscoverTitle.css"
 
 export const DiscoverTitle = () => {
     return (

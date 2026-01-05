@@ -1,5 +1,5 @@
 import { Outlet } from "react-router";
-import Navbar from "../../componentes/NavBar/Navbar";
+import Navbar from "../../componentes/organisms/NavBar/Navbar";
 
 export const Layout = () => {
     return (

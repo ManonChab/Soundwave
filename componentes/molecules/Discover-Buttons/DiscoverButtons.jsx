@@ -1,6 +1,6 @@
-import microphone from "../../src/assets/microphone.svg"
-import albums from "../../src/assets/albums.svg"
-import more from "../../src/assets/more.svg"
+import microphone from "../../../src/assets/microphone.svg"
+import albums from "../../../src/assets/albums.svg"
+import more from "../../../src/assets/more.svg"
 import "./DiscoverButtons.css"
 
 

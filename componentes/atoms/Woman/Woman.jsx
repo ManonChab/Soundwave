@@ -1,4 +1,4 @@
-import img from "../../src/assets/landing-page-girl.png"
+import img from "../../../src/assets/landing-page-girl.png"
 import "./woman.css"
 
 const Woman = () => {

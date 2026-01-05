@@ -1,5 +1,5 @@
-import Menu from "../Navbar-Menu/Menu";
-import Logo from "../Logo/Logo";
+import Menu from "../../atoms/Navbar-Menu/Menu";
+import Logo from "../../atoms/Logo/Logo";
 import "./Navbar.css"
 
 const Navbar = () => {

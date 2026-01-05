@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router";
-import Home from "../pages/Home";
-import Discover from "../pages/Discover";
-import Join from "../pages/Join";
+import Home from "../../componentes/pages/Home"
+import Discover from "../../componentes/pages/Discover";
+import Join from "../../componentes/pages/Join";
 import { Layout } from "../layout/Layout";
 
 
