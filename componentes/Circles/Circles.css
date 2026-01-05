@@ -1,0 +1,36 @@
+.circle {
+    position: fixed;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,1);
+    z-index: 1;
+}
+
+#circle1 {
+    background-color: #bc3a801a;
+    width: 30rem;
+    height: 30rem;
+    border-radius: 15rem;
+    left: 10rem;
+    bottom: 10rem;
+
+}
+
+#circle2 {
+    background-color: #3457b21a;
+    width: 30rem;
+    height: 30rem;
+    border-radius: 15rem;
+    left: 38rem;
+    bottom: 23rem;
+}
+
+#circle3 {
+    background-color: #3457b21a;
+    width: 45rem;
+    height: 45rem;
+    border-radius: 25rem;
+    left:90rem;
+    top: 38rem;
+}

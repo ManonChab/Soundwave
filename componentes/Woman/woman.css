@@ -1,0 +1,12 @@
+.box {
+    background-color: rgb(47,48,58);
+}
+
+.woman {
+    position: absolute;
+    width: 32rem;
+    margin-right: 100px;
+    z-index: 2;
+    left: 25rem;
+    bottom: 8%;
+}

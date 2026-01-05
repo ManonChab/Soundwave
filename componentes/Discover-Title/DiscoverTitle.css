@@ -1,0 +1,22 @@
+.discover-main-info {
+    background-color: none;
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    width: fit-content;
+}
+.discover-title {
+        color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 3.5rem;
+    margin-bottom: 0;
+}
+
+.discover-catchphrase {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 1.2rem;
+}
+

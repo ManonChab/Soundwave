@@ -1,0 +1,21 @@
+.discover-background {
+    position: fixed;
+    background-color: #2F303A;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.DiscoverMain {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
