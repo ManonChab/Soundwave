@@ -1,0 +1,6 @@
+.FooterInfo {
+    display: flex;
+    gap: 1.5rem;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}

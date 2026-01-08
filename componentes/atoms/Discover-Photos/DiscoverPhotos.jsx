@@ -3,8 +3,8 @@ import "./DiscoverPhotos.css"
 
 export const DiscoverPhotos = () => {
     return (
-        <div>
+        <>
             <img src={covers} alt="albums covers" className="Covers"/>
-        </div>
+        </>
     )
 }

@@ -1,6 +1,6 @@
 import "./Circles.css"
 
-const Circles = () => {
+export const Circles = () => {
     return (
         <div>
             <div className="circle" id="circle1"></div>
@@ -9,5 +9,3 @@ const Circles = () => {
         </div>
     )
 }
-
-export default Circles

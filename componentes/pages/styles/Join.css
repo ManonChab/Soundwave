@@ -1,0 +1,21 @@
+.JoinBackground {
+    background-color:#2F303A ;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+}
+
+.JoinMain {
+    display: flex;
+    position: absolute;
+    left: 15%;
+    right: 15%;
+    top: 15%;
+    gap: 3rem;
+    justify-content: space-around;
+    align-items: center;
+    bottom: 50%;
+    
+}

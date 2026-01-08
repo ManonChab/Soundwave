@@ -1,16 +1,20 @@
 import React from "react"
 import "../pages/styles/Discover.css"
-import { DiscoverTitle } from "../organisms/Discover-Title/DiscoverTitle"
+import { DiscoverTitle } from "../molecules/Discover-Title/DiscoverTitle"
 import { DiscoverPhotos } from "../atoms/Discover-Photos/DiscoverPhotos"
+import { Footer } from "../organisms/Footer/Footer"
 
 const Discover = () => {
     return (
-        <div className="discover-background">
+        <>
+        <div className="DiscoverBackground">
             <main className="DiscoverMain">
                 <DiscoverTitle></DiscoverTitle>
                 <DiscoverPhotos></DiscoverPhotos>
             </main>
         </div>
+        <Footer></Footer>
+        </>
     )
 }
 

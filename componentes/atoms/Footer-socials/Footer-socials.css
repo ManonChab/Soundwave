@@ -1,0 +1,28 @@
+.Socials {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.TwitterSocial {
+    display: flex;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    gap: 5px;
+}
+
+.FbSocial {
+    display: flex;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    gap: 5px;
+}
+
+.Twitter {
+    width: 1rem;
+}
+
+.Facebook {
+    width: 1rem;
+}
+

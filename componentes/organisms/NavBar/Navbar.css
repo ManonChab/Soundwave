@@ -7,3 +7,12 @@
     position: relative;
 
 } 
+
+@media (max-width: 600px) {
+    .Navbar {
+        display: flex;
+        justify-content: flex-start
+        
+    }
+
+}

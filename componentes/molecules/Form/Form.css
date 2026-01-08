@@ -1,0 +1,36 @@
+.JoinForm {
+    background-color: #202027;
+    display: flex;
+    flex-direction: column;
+    width: 35rem;
+    height: 25rem;
+    border-radius: 25px;
+}
+
+label {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    margin-top: 2rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+}
+
+input {
+    border-color: #2E3852;
+    border-width: 1px;
+    background-color: #202027;
+    border-style: solid;
+    height: 2rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    margin-top: 0.5rem;
+}
+
+.JoinButton {
+    background-color: #1762A7;
+    color: white;
+    margin: 2rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    border-radius: 10px;
+}
